@@ -1,0 +1,10 @@
+.list{
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    
+}
+
+.item{
+    margin-right: 1em;
+}

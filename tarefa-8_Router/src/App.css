@@ -1,0 +1,172 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+
+
+
+.equipe {
+  width: 800px;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+
+
+
+
+
+.bloco-contato {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: row;
+  
+}
+
+.bloco-contato {
+  display: flex;
+  flex: 5;
+  
+}
+
+.bloco-info {
+  
+  margin-left: 20px;
+  text-align: left;
+  flex: 1;
+  background-color: #848484;
+  padding: 20px;
+  border-radius: 30px;
+}
+
+.bloco-equipe {
+  width: 800px;
+  
+  
+}
+
+.empresa-nm{
+  font-size: 25px;
+  text-align: left;
+  margin-bottom: -20px;
+}
+
+
+
+
+
+
+
+.membros{
+  display: flex;
+  flex-direction: row;
+  margin-bottom: 20px;
+}
+
+.foto-equipe{
+  
+  height: 150px;
+  
+  margin-right: 20px;
+}
+
+
+.grupo{
+  background-color: #848484;
+  padding: 20px;
+  border-radius: 30px;
+  margin-bottom: 100px;
+}
+
+.carac p{
+  text-align: left;
+}
+
+.subtitulo{
+  font-size: 20px;
+  text-align: left;
+}
+
+
+.bloco-ref{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  padding: 20px;
+  
+}
+.bloco-ref h2{
+  margin-left: 10px;
+  text-align: left;
+  color: white;
+}
+
+.bloco-ref h2:hover{
+  margin-left: 10px;
+  text-align: left;
+  color: rgb(79, 39, 255);
+  transition: 0.5s;
+}
+
+.bloco-sub-ref p{
+  text-align: left;
+  margin-left: 10px;
+  background-color: black;
+  border-radius: 20px;
+  padding: 10px;
+  color: white;
+}
+
+
+
+.area{
+  width: 300px;
+  height: auto;
+}
+
+
+
+.bloco{
+  background-color: #848484;
+  padding: 20px;
+  border-radius: 30px;
+}
